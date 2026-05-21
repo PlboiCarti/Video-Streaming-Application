@@ -1,0 +1,51 @@
+# ============================
+# Python cache
+# ============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ============================
+# Virtual environments
+# ============================
+venv/
+env/
+.venv/
+.env/
+
+# ============================
+# Video / media files (chỉ giữ lại movie.Mjpeg)
+# ============================
+
+# Ignore tất cả video
+*.mp4
+*.mjpeg
+*.MJPEG
+*.Mjpeg
+*.avi
+*.mov
+
+# Ngoại lệ: Giữ lại file mẫu duy nhất dùng để chạy demo
+!KOENIGSEGG_raw.mjpeg
+
+# ============================
+# IDE / Editor
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================
+# OS artifacts
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Logs
+# ============================
+*.log

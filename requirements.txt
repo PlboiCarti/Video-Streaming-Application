@@ -1,0 +1,16 @@
+# ============================================================
+# requirements.txt — RTP Video Streaming Project
+# ============================================================
+# Cài đặt tất cả thư viện bằng lệnh:
+#   pip install -r requirements.txt
+#
+# Các thư viện built-in (không cần cài):
+#   tkinter, socket, threading, sys, traceback,
+#   os, queue, time, random, io
+# ============================================================
+
+# Hiển thị ảnh JPEG trong GUI (dùng trong Client.py)
+Pillow>=10.0.0
+
+# Kiểm tra độ phân giải video (dùng trong testchatluong.py)
+opencv-python>=4.8.0
